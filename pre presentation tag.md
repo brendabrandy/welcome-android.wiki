@@ -16,7 +16,3 @@
 
 [2016-12-19 08:00:09] brendabrandy made changes to /addTagByHash, /wiki:  commiting again  [link](https://github.com/brendabrandy/welcome-android/commit/7a827dbd6b725e3573782cb9425fbacfbb73cac4)
 
-[comment]: cc39b8858ddbc61768222b512791d94e283c10c7
-
-[2016-12-19 06:14:51] brendabrandy made changes to /test1.txt, /test2.txt:  before presentation  [link](https://github.com/brendabrandy/welcome-android/commit/cc39b8858ddbc61768222b512791d94e283c10c7)
-
