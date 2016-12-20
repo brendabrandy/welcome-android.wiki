@@ -6,3 +6,7 @@
 
 [2016-12-19 19:29:44] brendabrandy made changes to /test1.txt:  making changes here  [link](https://github.com/brendabrandy/welcome-android/commit/9f789ec6686c8111f089f9183a41b271691eb523)
 
+[comment]: 143cc8886f8a5ce6cbeeb10d188285770af0978e
+
+[2016-12-19 19:30:56] brendabrandy made changes to /test1.txt:  making changes here  [link](https://github.com/brendabrandy/welcome-android/commit/143cc8886f8a5ce6cbeeb10d188285770af0978e)
+
